@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Perpustakaan<span class="highlight"> Digital</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#koleksi" class="nav-link">Koleksi</a></li>
+                <li><a href="#kategori" class="nav-link">Kategori</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#kontak" class="nav-link btn-nav">Hubungi Kami</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Jelajahi Dunia</span>
+                    <span class="title-line gradient-text">Pengetahuan Tanpa Batas</span>
+                </h1>
+                <p class="hero-description">
+                    Temukan ribuan koleksi buku dari berbagai genre. Perpustakaan digital modern untuk generasi pembelajar masa depan.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#koleksi" class="btn btn-primary">Jelajahi Koleksi</a>
+                    <a href="#tentang" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Koleksi Buku</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2000+</div>
+                        <div class="stat-label">Anggota Aktif</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Kategori</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="book-stack">
+                    <div class="book book-1"></div>
+                    <div class="book book-2"></div>
+                    <div class="book book-3"></div>
+                    <div class="book book-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Cari judul buku, penulis, atau kategori...">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Section -->
+    <section id="kategori" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kategori Populer</h2>
+                <p class="section-subtitle">Pilih kategori favorit Anda</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3 class="category-name">Sains & Teknologi</h3>
+                    <p class="category-count">450 Buku</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">📖</div>
+                    <h3 class="category-name">Sastra & Fiksi</h3>
+                    <p class="category-count">680 Buku</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3 class="category-name">Seni & Budaya</h3>
+                    <p class="category-count">320 Buku</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">💼</div>
+                    <h3 class="category-name">Bisnis & Ekonomi</h3>
+                    <p class="category-count">540 Buku</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🏛️</div>
+                    <h3 class="category-name">Sejarah</h3>
+                    <p class="category-count">380 Buku</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧠</div>
+                    <h3 class="category-name">Psikologi</h3>
+                    <p class="category-count">290 Buku</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksi Buku Section -->
+    <section id="koleksi" class="books-collection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Koleksi Terbaru</h2>
+                <p class="section-subtitle">Buku-buku pilihan terbaru untuk Anda</p>
+            </div>
+            <div class="books-grid">
+                <!-- Book Card 1 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="book-badge">Baru</div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Algoritma dan Struktur Data</h3>
+                        <p class="book-author">Dr. Ahmad Hidayat</p>
+                        <div class="book-meta">
+                            <span class="book-category">Teknologi</span>
+                            <span class="book-year">2024</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.8/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+
+                <!-- Book Card 2 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Merajut Mimpi di Negeri Senja</h3>
+                        <p class="book-author">Siti Nurhaliza</p>
+                        <div class="book-meta">
+                            <span class="book-category">Fiksi</span>
+                            <span class="book-year">2024</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.9/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+
+                <!-- Book Card 3 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Strategi Bisnis Modern</h3>
+                        <p class="book-author">Budi Santoso, MBA</p>
+                        <div class="book-meta">
+                            <span class="book-category">Bisnis</span>
+                            <span class="book-year">2024</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.6/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+
+                <!-- Book Card 4 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="book-badge popular">Populer</div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Psikologi Kehidupan Sehari-hari</h3>
+                        <p class="book-author">Prof. Maria Wijaya</p>
+                        <div class="book-meta">
+                            <span class="book-category">Psikologi</span>
+                            <span class="book-year">2023</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.9/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+
+                <!-- Book Card 5 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Sejarah Peradaban Dunia</h3>
+                        <p class="book-author">Dr. Rahman Hakim</p>
+                        <div class="book-meta">
+                            <span class="book-category">Sejarah</span>
+                            <span class="book-year">2023</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.7/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+
+                <!-- Book Card 6 -->
+                <div class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);"></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Seni Melukis untuk Pemula</h3>
+                        <p class="book-author">Dewi Lestari</p>
+                        <div class="book-meta">
+                            <span class="book-category">Seni</span>
+                            <span class="book-year">2024</span>
+                        </div>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.8/5</span>
+                        </div>
+                        <button class="btn-book">Pinjam Buku</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section id="tentang" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2 class="section-title">Tentang Perpustakaan Kami</h2>
+                        <p class="section-subtitle">Komitmen untuk pendidikan berkualitas</p>
+                    </div>
+                    <p class="about-description">
+                        Perpustakaan Digital adalah platform modern yang menghubungkan para pembelajar dengan ribuan koleksi buku berkualitas. Kami berkomitmen untuk memberikan akses mudah dan cepat ke berbagai sumber pengetahuan.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <div class="feature-text">
+                                <h4>Koleksi Lengkap</h4>
+                                <p>Ribuan buku dari berbagai kategori dan genre</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">
+                                <h4>Akses Cepat</h4>
+                                <p>Sistem pencarian dan peminjaman yang mudah</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-text">
+                                <h4>Rekomendasi Personal</h4>
+                                <p>Saran buku sesuai minat dan riwayat bacaan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="stats-card">
+                        <div class="stat-circle">
+                            <div class="circle-text">5000+</div>
+                        </div>
+                        <p>Total Koleksi</p>
+                    </div>
+                    <div class="stats-card">
+                        <div class="stat-circle">
+                            <div class="circle-text">2000+</div>
+                        </div>
+                        <p>Anggota</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">📚</span>
+                        <span class="logo-text">Perpustakaan<span class="highlight">Digital</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Platform perpustakaan digital modern untuk generasi pembelajar masa depan.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#koleksi">Koleksi</a></li>
+                        <li><a href="#kategori">Kategori</a></li>
+                        <li><a href="#tentang">Tentang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Kontak</h4>
+                    <ul class="footer-links">
+                        <li>📧 info@perpustakaan.com</li>
+                        <li>📱 +62 812 3456 7890</li>
+                        <li>📍 Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">Jam Operasional</h4>
+                    <ul class="footer-links">
+                        <li>Senin - Jumat: 08:00 - 20:00</li>
+                        <li>Sabtu: 09:00 - 17:00</li>
+                        <li>Minggu: Tutup</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Perpustakaan Digital. Dibuat dengan HTML & CSS.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
